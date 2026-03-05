@@ -114,7 +114,7 @@ Por otro lado, sus principales desventajas radican en su inespecificidad, la GSR
 
 Como otro punto a destacar, la calibración personalizada al establecerse empíricamente dependiendo del paciente, implica un problema de aplicabilidad, pues el umbral no es generalizado, inclusive esta sujeto a errores a un solo paciente, pues puede presentar alteraciones en toma durante el día como los ya mencionados (hidratación piel, temperatura...), o como respuesta al ruido ambiente, aunque dicho ruido es sujeto a un filtro pasa bajos que impide este margen de error.
 
-### d) Eficiencia de monitoreo ambultaorio
+### d) Eficiencia de monitoreo ambulatorio
 
 Primeramente, se evaluó su eficacia del sistema para monitoreo ambulatorio del estrés en entornos como oficinas, aulas o el propio hogar, el sistema demostró ser parcialmente eficaz para el monitoreo ambulatorio del estrés en entornos cotidianos, aunque con limitaciones importantes que deben considerarse para su aplicación. A pesar de su portabilidad y bajo costo, aún esta sujeto a error causado por movimientos del paciente, es decir, el paciente se vería limitado en sus actividades diarias al no poder usar una de sus manos con naturalidad. Además, tal como se planteó, la incapacidad del sistema de diferenciar un incremento del voltaje causado por estrés o por una excitación positiva, o incluso por cambios en el ambiente, limita la interpretación de los valores realmente deseados. [8]
 
@@ -133,13 +133,21 @@ En cuanto al GSR, su medición aunque sensible, no nos permite tener un enfoque 
 ## VI. BIBLIOGRAFÍA
 
 [1] A. Rosero, Estimación del nivel de estrés basada en la respuesta galvánica cutánea (GSR), Colombia, UMNG facultad de ingeniería biomédica, sep. 2025.
+
 [2] W. Boucsein, Electrodermal Activity. Nueva York, NY, EE. UU.: Springer Science & Business Media, 2012. 
+
 [3] International Electrotechnical Commission, *IEC 60479-1:2018 - Effects of current on human beings and livestock - Part 1: General aspects*. Ginebra, Suiza: IEC, 2018.
+
 [4] W. Boucsein, Electrodermal Activity, 2ª ed. Nueva York, NY, EE. UU.: Springer, 2012.
+
 [5] M. van Dooren, J. J. de Vries, y J. H. Janssen, "Emotional sweating across the body: Comparing 16 different skin conductance measurement locations," Physiology & Behavior, mayo 2012.
+
 [6] P. D. Clouston, C. J. Lim, C.V de Faria, y J. W. Lance, "Sudomotor nerve conduction velocity and central processing time of the skin conductance response," Clinical Neurophysiology, nov. 2003. 
+
 [7] W. Boucsein, Electrodermal Activity, 2ª ed. Nueva York, NY, EE. UU.: Springer, 2012.
+
 [8] B. Cowley y J. Torniainen, "A short review and primer on electrodermal activity in human computer interaction applications," arXiv preprint, vol. 1608, no. 06986, 2016. 
+
 [9] J. Hu, S. Modanloo, J. Squires, J. Harrold, y D. Harrison, "The validity of skin conductance for assessing acute pain in infants: A scoping review", *NIST COVID-19 Database*, 2020. 
 
 
